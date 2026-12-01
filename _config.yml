@@ -1,14 +1,60 @@
-title: Shailesh Singh | Senior Software Engineer
-description: Senior Android Developer and Java Backend Developer with 9+ years of overall software engineering experience specializing in Kotlin, Java, Android, Spring Boot, REST APIs, and Microservices.
+title: "Shailesh Singh | Senior Software Engineer"
+
+description: >-
+  Senior Software Engineer with 9+ years of overall experience in Android
+  development using Kotlin and Java, and Java backend development using
+  Spring Boot, REST APIs, Microservices, and PostgreSQL.
 
 remote_theme: mmistakes/minimal-mistakes
+
+minimal_mistakes_skin: "air"
+
+locale: "en-IN"
+timezone: "Asia/Kolkata"
+
+url: "https://sunny963.github.io"
+baseurl: ""
+
+repository: "sunny963/sunny963.github.io"
+
 plugins:
   - jekyll-include-cache
 
-# Disable Recent Posts Section
+markdown: kramdown
+
+highlighter: rouge
+
+permalink: /:categories/:title/
+
 paginate: 0
+
 show_excerpts: false
+
+search: false
+
+breadcrumbs: false
 
 collections:
   posts:
     output: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+      author_profile: false
+      read_time: false
+      share: false
+      comments: false
+      related: false
+
+include:
+  - _pages
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
