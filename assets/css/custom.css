@@ -60,22 +60,28 @@ body {
   padding-right: 0 !important;
 }
 
-/* Portfolio outer spacing */
+/* =========================================================
+   PORTFOLIO OUTER SPACING — VIEWPORT CENTERED
+   ========================================================= */
+
 .portfolio-shell {
-  width: 100% !important;
+  position: relative !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+
+  width: calc(100vw - 80px) !important;
   max-width: none !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-  padding-left: 40px !important;
-  padding-right: 40px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
   box-sizing: border-box !important;
 }
 
 /* Tablet */
 @media (max-width: 900px) {
   .portfolio-shell {
-    padding-left: 24px !important;
-    padding-right: 24px !important;
+    width: calc(100vw - 48px) !important;
   }
 }
 
