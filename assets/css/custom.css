@@ -1,97 +1,71 @@
 /* SHAILESH SINGH — PORTFOLIO DESIGN SYSTEM | Minimal Mistakes */
 :root{--p-bg:#f7f8fc;--p-surface:#fff;--p-ink:#0f172a;--p-text:#334155;--p-muted:#64748b;--p-line:#e2e8f0;--p-blue:#2563eb;--p-blue-dark:#1d4ed8;--p-radius:20px;--p-shadow:0 12px 36px rgba(15,23,42,.055);--p-shadow-hover:0 18px 42px rgba(15,23,42,.10)}
-body,#main,.page,.page__content{background:transparent}
-/* GLOBAL WIDTH FIX — do not depend on the splash layout class */
+/* =========================================================
+   MINIMAL MISTAKES LAYOUT RESET — PORTFOLIO WIDTH
+   ========================================================= */
+
+body,
+#main,
+.page,
+.page__content {
+  background: transparent;
+}
+
+/* Remove theme max-widths and horizontal gutters */
 #main,
 .initial-content,
 .page,
 .page__inner-wrap,
-.page__content {
+.page__content,
+.layout--splash #main,
+.layout--splash .initial-content,
+.layout--splash .page,
+.layout--splash .page__inner-wrap,
+.layout--splash .page__content {
   display: block !important;
   width: 100% !important;
   max-width: none !important;
+  min-width: 0 !important;
+
   margin-left: 0 !important;
   margin-right: 0 !important;
-  box-sizing: border-box !important;
-}
-.page__content {
+
   padding-left: 0 !important;
   padding-right: 0 !important;
-}
-/* =========================================================
-   GLOBAL THEME LAYOUT RESET
-   ========================================================= */
-
-/* =========================================================
-   THEME CONTAINER — FULL VIEWPORT WIDTH
-   ========================================================= */
-
-html,
-body {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-}
-
-/* Break the theme's constrained main container */
-#main {
-  display: block !important;
-  position: relative !important;
-
-  width: 100vw !important;
-  max-width: none !important;
-
-  margin-left: calc(50% - 50vw) !important;
-  margin-right: 0 !important;
-
-  padding: 0 !important;
-  box-sizing: border-box !important;
-}
-
-/* Remove constraints from nested theme wrappers */
-.initial-content,
-.page,
-.page__inner-wrap,
-.page__content {
-  display: block !important;
-  width: 100% !important;
-  max-width: none !important;
-
-  margin: 0 !important;
-  padding: 0 !important;
 
   float: none !important;
+
   box-sizing: border-box !important;
 }
 
-/* =========================================================
-   PORTFOLIO OUTER SPACING
-   ========================================================= */
-
+/* Portfolio shell */
 .portfolio-shell {
+  display: block;
   width: 100% !important;
   max-width: none !important;
+  min-width: 0 !important;
 
   margin: 0 !important;
-  padding: 40px !important;
+  padding: 0 40px !important;
 
   box-sizing: border-box !important;
 }
 
-/* Tablet */
+/* Tablet and tablet landscape */
 @media (max-width: 900px) {
   .portfolio-shell {
-    padding: 24px !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
   }
 }
 
-/* Mobile — preserve the layout you liked */
+/* Mobile — preserve the working layout */
 @media (max-width: 650px) {
-  #main {
-    width: 100% !important;
-    margin-left: 0 !important;
+  .portfolio-shell {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
   }
-
+}
   .portfolio-shell {
     width: 100% !important;
     margin: 0 !important;
