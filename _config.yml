@@ -1,11 +1,14 @@
-title: Shailesh Singh | Android Developer
-description: Experienced Android Developer with 7.5+ years of expertise in mobile app development
+title: Shailesh Singh | Senior Software Engineer
+description: Senior Android Developer and Java Backend Developer with 9+ years of overall software engineering experience specializing in Kotlin, Java, Android, Spring Boot, REST APIs, and Microservices.
+
 remote_theme: mmistakes/minimal-mistakes
 plugins:
   - jekyll-include-cache
-  # Disable Recent Posts Section
+
+# Disable Recent Posts Section
 paginate: 0
 show_excerpts: false
+
 collections:
   posts:
     output: false
