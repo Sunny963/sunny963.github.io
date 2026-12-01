@@ -62,18 +62,19 @@ body {
 
 /* Portfolio outer spacing */
 .portfolio-shell {
-  width: calc(100vw - 80px) !important;
+  width: calc(100vw - 60px) !important;
   max-width: none !important;
-  margin-left: 40px !important;
-  margin-right: 40px !important;
+  margin-left: 50px !important;
+  margin-right: 50px !important;
+  box-sizing: border-box !important;
 }
 
 /* Tablet */
 @media (max-width: 900px) {
   .portfolio-shell {
-    width: calc(100vw - 48px) !important;
-    margin-left: 24px !important;
-    margin-right: 24px !important;
+    width: calc(100vw - 40px) !important;
+    margin-left: 20px !important;
+    margin-right: 20px !important;
   }
 }
 
