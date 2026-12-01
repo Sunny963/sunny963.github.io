@@ -1,305 +1,534 @@
 ---
 layout: splash
-title: Shailesh Singh | Senior Software Engineer | Android & Java Backend
+title: "Shailesh Singh | Senior Software Engineer"
+permalink: /
+classes: wide
+author_profile: false
 ---
 
-# Shailesh Singh | Senior Software Engineer
+<div class="portfolio-hero">
 
-Senior Android Developer | Java Backend Developer | Kotlin | Java | Spring Boot
+  <div class="portfolio-eyebrow">
+    SENIOR SOFTWARE ENGINEER · 9+ YEARS EXPERIENCE
+  </div>
 
-## 🚀 About Me
+  <h1>Hi, I'm <span>Shailesh Singh</span></h1>
 
-I'm a **Senior Software Engineer with 9+ years of overall software engineering experience**, specializing in Android Native development using **Kotlin and Java**, with hands-on experience in **Java Backend Development using Spring Boot, REST APIs, and Microservices**.
+  <h2>Building Mobile Experiences & Backend Systems</h2>
 
-Throughout my career, I've worked on e-commerce, cinema, social networking, logistics, and utility applications, contributing to application architecture, feature development, API integrations, backend services, performance optimization, debugging, and production support.
+  <p class="portfolio-subtitle">
+    Senior Android Developer specializing in Kotlin and Java,
+    with professional experience in Java Backend Development,
+    Spring Boot, REST APIs, and backend services.
+  </p>
 
-I focus on building reliable, scalable, maintainable software using clean coding practices, appropriate architecture, and practical engineering solutions.
+  <div class="portfolio-tags">
+    <span>Android</span>
+    <span>Kotlin</span>
+    <span>Java</span>
+    <span>Spring Boot</span>
+    <span>REST APIs</span>
+    <span>Microservices</span>
+  </div>
 
-### 💼 Professional Experience
+  <div class="portfolio-actions">
 
-- **Senior Software Engineer** – Recro | 2026
-- **SDE II – Software Engineer** – TEKsystems | Tata CLiQ | 2022–2026
-- **Android Developer** – Mobcoder Technologies | 2021–2022
-- **Android Developer** – Augurs Technologies | 2020–2021
-- **Software Engineer** – FirstWire Apps | 2018–2020
-- **Android Developer** – Logimetrix Techsolutions | 2017–2018
+    <a href="#projects"
+       class="portfolio-btn portfolio-btn-primary">
+      Explore Projects
+    </a>
 
-### 🧩 Core Expertise
+    <a href="https://www.linkedin.com/in/shailesh-singh-8a5108124/"
+       class="portfolio-btn portfolio-btn-secondary"
+       target="_blank"
+       rel="noopener noreferrer">
+      LinkedIn
+    </a>
 
-**Android Development**
-- Kotlin & Java
-- Android SDK
-- Jetpack Compose
-- MVVM & Clean Architecture
-- Kotlin Coroutines & Flow
-- Room Database
-- Dependency Injection
-- REST API Integration
-- Firebase
-- Application Performance Optimization
+    <a href="mailto:shailesh2771993@gmail.com"
+       class="portfolio-btn portfolio-btn-secondary">
+      Contact Me
+    </a>
 
-**Java Backend Development**
-- Java 21 & Core Java
-- Spring Boot & Spring MVC
-- RESTful APIs
-- Microservices Architecture
-- Spring Data JPA & Hibernate
-- PostgreSQL & SQL
-- Spring Security
-- JWT & OAuth 2.0
-- Kafka
-- Redis
-- Spring Cloud
-- Testing with JUnit & Mockito
+  </div>
 
-### 🏆 Achievements
+  <p class="portfolio-status">
+    Open to Senior Android Developer and Java Backend Developer opportunities
+  </p>
 
-- Recognized as **Tech Champion** for technical contributions at Tata CLiQ Luxury.
-- Received a **Certificate of Appreciation** for contributions to Tata CLiQ Fashion.
-- Contributed to large-scale e-commerce application development and maintenance.
-- Worked on performance optimization, application stability, API integrations, and scalable application architecture.
+</div>
 
-### 🌱 Continuous Learning
+<div class="portfolio-stats">
 
-Continuously expanding my expertise in:
+  <div class="portfolio-stat">
+    <strong>9+</strong>
+    <span>Years Experience</span>
+  </div>
 
-- Advanced Android architecture and application design
-- Kotlin Multiplatform (KMP)
-- Compose Multiplatform (CMP)
-- Java Backend Development
-- Spring Boot & Microservices
-- Backend system design
-- Distributed systems and scalable application architecture
+  <div class="portfolio-stat">
+    <strong>Android</strong>
+    <span>Mobile Engineering</span>
+  </div>
 
-🎯 **Career Focus:** Building scalable, reliable, and user-centric software solutions across mobile and backend technologies.
+  <div class="portfolio-stat">
+    <strong>Java</strong>
+    <span>Backend Development</span>
+  </div>
 
-🚀 **Currently open to Senior Android Developer and Java Backend Developer opportunities. Immediate Joiner.**
+  <div class="portfolio-stat">
+    <strong>Multiple</strong>
+    <span>Product Domains</span>
+  </div>
 
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### Android Development
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-346ac1?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Kotlin Coroutines](https://img.shields.io/badge/Coroutines-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
-![Room](https://img.shields.io/badge/Room%20Database-FFD700?style=for-the-badge&logo=sqlite&logoColor=black)
-
-MVVM, Clean Architecture, MVI, Android SDK, Jetpack Libraries, Kotlin Flow, Hilt, Dependency Injection, WorkManager, Navigation, Lifecycle Components, Modularization
-
-### Java Backend Development
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-Java 21, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security, REST APIs, Microservices, Spring Cloud, Eureka, OpenFeign, WebClient, RestClient, JWT, OAuth 2.0, Kafka, Redis, Resilience4j
-
-### Databases & Data Storage
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-
-SQL, Room, Entity Relationships, Database Transactions, Query Optimization, Redis Caching
-
-### API & Integration
-
-REST APIs, Retrofit, OkHttp, JSON, API Authentication, OAuth, Third-Party Integrations, Web Services, OpenAPI/Swagger
-
-### Testing & Tools
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-JUnit, Mockito, Git, GitHub, GitLab, Gradle, Maven, Docker, Postman, Android Studio, IntelliJ IDEA, Jira, CI/CD, Agile, Scrum, Code Reviews
+</div>
 
 ---
 
-## 💼 Professional Experience
+# About Me
 
-### Senior Software Engineer | Recro
-**Client: Influx | 2026**
+I'm a Senior Software Engineer with 9+ years of overall software engineering experience, specializing in Android application development using Kotlin and Java, with hands-on experience in Java backend development.
 
-Worked on cinema application platforms, including Marcus, contributing to application development, maintenance, backend API development, integrations, debugging, and issue resolution.
+Throughout my career, I've contributed to applications and services across e-commerce, cinema, social networking, logistics, and utility domains.
 
-- Developed and maintained Java backend APIs for the Marcus cinema platform.
-- Implemented backend API logic, business workflows, request/response handling, and service integrations.
-- Collaborated across mobile and backend components to support application functionality and feature delivery.
-- Participated in debugging, code reviews, and Agile development activities.
+My experience includes building Android applications, implementing backend business logic, developing REST APIs, integrating services, working with databases, debugging production issues, and collaborating with cross-functional engineering teams.
 
-### SDE II – Software Engineer | TEKsystems
-**Client: Tata CLiQ | 2022–2026**
-
-Contributed to Tata CLiQ Fashion and Tata CLiQ Luxury e-commerce platforms, working across Android application development and Java backend services.
-
-- Developed and maintained application features across Home, Product Listing, Product Details, Cart, Wishlist, and Checkout workflows.
-- Developed backend services and REST APIs using Java and Spring Boot.
-- Implemented business logic, database operations, integrations, validations, and service communication.
-- Worked with Spring Data JPA, Hibernate, PostgreSQL, Spring Security, and microservices architecture.
-- Contributed to application performance, stability, debugging, testing, and code quality.
-- Collaborated with backend, mobile, QA, and product teams to deliver end-to-end functionality.
-
-### Android Developer | Mobcoder Technologies Pvt. Ltd.
-**2021–2022**
-
-- Developed Android application features using Kotlin and Java.
-- Integrated REST APIs and third-party services.
-- Worked on application architecture, debugging, performance improvements, and feature delivery.
-
-### Android Developer | Augurs Technologies Pvt. Ltd.
-**2020–2021**
-
-- Developed Android applications and integrated REST APIs and third-party services.
-- Implemented application features and supported testing and production releases.
-
-### Software Engineer | FirstWire Apps
-**2018–2020**
-
-- Developed application business logic, API integrations, database functionality, and software enhancements.
-- Worked with REST and GraphQL integrations.
-
-### Android Developer | Logimetrix Techsolutions Pvt. Ltd.
-**2017–2018**
-
-- Developed Android applications involving location-based services, attendance management, database operations, and backend integrations.
+I focus on writing maintainable code, building reliable applications, improving user experiences, and solving practical engineering problems.
 
 ---
 
-## 📱 Featured Projects
+# What I Do
 
-### 🛍️ Tata CLiQ – E-Commerce Platform
+<div class="portfolio-expertise-grid">
 
-A large-scale e-commerce platform offering fashion, lifestyle, and luxury products.
+<div class="portfolio-card">
 
-**My Contributions:**
-- Developed and maintained Android application features across Home, PLP, PDP, Cart, Wishlist, and Checkout.
-- Worked on application architecture, API integrations, feature development, debugging, and performance optimization.
-- Contributed to Java/Spring Boot backend functionality, business logic, REST APIs, database operations, and service integrations.
+<h3>Android Engineering</h3>
 
-**Technologies:** Kotlin, Java, Android, Jetpack Compose, MVVM, Clean Architecture, Spring Boot, REST APIs, PostgreSQL
+<p>
+Building scalable, maintainable, and user-focused Android applications.
+</p>
 
----
+<ul>
+<li>Kotlin & Java</li>
+<li>Android SDK</li>
+<li>Jetpack Compose</li>
+<li>MVVM & Clean Architecture</li>
+<li>Coroutines & Flow</li>
+<li>StateFlow & SharedFlow</li>
+<li>Room & DataStore</li>
+<li>Dependency Injection</li>
+<li>REST API Integration</li>
+<li>Performance & Stability</li>
+</ul>
 
-### 💎 Tata CLiQ Luxury
+</div>
 
-Premium shopping application focused on luxury fashion, accessories, beauty, and lifestyle products.
+<div class="portfolio-card">
 
-**My Contributions:**
-- Developed and maintained application functionality and key shopping workflows.
-- Contributed to performance improvements, application stability, debugging, and feature enhancements.
-- Collaborated with cross-functional teams to deliver quality releases.
+<h3>Java Backend Engineering</h3>
 
-**Technologies:** Kotlin, Java, Android, Jetpack Compose, MVVM, REST APIs, Firebase
+<p>
+Developing backend APIs, services, business logic, and integrations.
+</p>
 
----
+<ul>
+<li>Java & Core Java</li>
+<li>Spring Boot</li>
+<li>RESTful APIs</li>
+<li>Microservices</li>
+<li>Spring Data JPA</li>
+<li>Hibernate</li>
+<li>PostgreSQL & SQL</li>
+<li>Spring Security</li>
+<li>JWT & OAuth 2.0</li>
+<li>Kafka & Redis</li>
+</ul>
 
-### 🎬 Marcus – Cinema Platform
+</div>
 
-Cinema application platform supporting movie discovery, cinema information, showtimes, and user-facing functionality.
-
-**My Contributions:**
-- Developed and maintained Java backend APIs supporting cinema application features and business workflows.
-- Implemented API logic, request/response handling, service integrations, and debugging of backend issues.
-- Collaborated across mobile and backend components to support feature delivery.
-
-**Technologies:** Java, Backend APIs, REST, API Integrations
-
----
-
-### 🌐 Kiveez – Social & Marketplace Application
-
-A multifunctional social networking and marketplace application featuring:
-
-- **Chat:** One-to-one and group messaging with audio/video calling.
-- **Social Feed:** Content sharing, hashtags, and interest-based interactions.
-- **Job & Candidate Search:** Location-based search and Google Maps integration.
-- **Matrimony:** Preference-based profile discovery and matching.
-- **Marketplace:** Buy-and-sell functionality for products.
-
-**Technologies:** Android, Java, Kotlin, REST APIs, Google Maps, Firebase
-
----
-
-### 📅 My Event App
-
-An event scheduling and task management application developed from scratch.
-
-**Features:**
-- Event scheduling and management.
-- Task organization and reminders.
-- User-friendly workflows.
-- Performance-focused implementation.
+</div>
 
 ---
 
-### 🗓️ Saudi Arabia Academic Calendar
+# Featured Projects
 
-An academic calendar application designed for users in Saudi Arabia, supporting culturally relevant calendar information and customizable notifications.
+<div id="projects" class="portfolio-project-grid">
 
-**Highlights:**
-- Academic calendar and event management.
-- Notification and reminder functionality.
-- Customized regional calendar support.
-- Used by 500+ educators.
+<div class="portfolio-card portfolio-project">
+
+<h3>Tata CLiQ</h3>
+
+<span class="portfolio-project-type">
+E-Commerce Platform
+</span>
+
+<p>
+A large-scale fashion and lifestyle e-commerce platform
+providing shopping experiences across multiple categories.
+</p>
+
+<ul>
+<li>Android application development</li>
+<li>Shopping and product-related workflows</li>
+<li>Java backend service development</li>
+<li>API integration and business logic</li>
+<li>Application maintenance and enhancements</li>
+</ul>
+
+<div class="portfolio-tech">
+Kotlin · Java · Android · Jetpack Compose · Spring Boot · REST APIs
+</div>
+
+</div>
+
+<div class="portfolio-card portfolio-project">
+
+<h3>Tata CLiQ Luxury</h3>
+
+<span class="portfolio-project-type">
+Luxury Commerce
+</span>
+
+<p>
+A premium shopping experience for luxury fashion,
+beauty, accessories, and lifestyle products.
+</p>
+
+<ul>
+<li>Android application feature development</li>
+<li>Shopping experience enhancements</li>
+<li>Application maintenance</li>
+<li>Performance and stability improvements</li>
+<li>Cross-functional collaboration</li>
+</ul>
+
+<div class="portfolio-tech">
+Kotlin · Java · Android · Jetpack Compose · REST APIs
+</div>
+
+</div>
+
+<div class="portfolio-card portfolio-project">
+
+<h3>Marcus</h3>
+
+<span class="portfolio-project-type">
+Cinema Platform · Backend
+</span>
+
+<p>
+Cinema platform supporting movie discovery,
+cinema information, showtimes, and application workflows.
+</p>
+
+<ul>
+<li>Java backend API development</li>
+<li>Business logic implementation</li>
+<li>Request and response handling</li>
+<li>Service integrations</li>
+<li>Debugging and issue resolution</li>
+</ul>
+
+<div class="portfolio-tech">
+Java · Backend APIs · REST · Service Integrations
+</div>
+
+</div>
+
+<div class="portfolio-card portfolio-project">
+
+<h3>Kiveez</h3>
+
+<span class="portfolio-project-type">
+Social & Marketplace Application
+</span>
+
+<p>
+A multifunctional application combining social networking,
+communication, job discovery, matrimony, and marketplace functionality.
+</p>
+
+<ul>
+<li>Social networking features</li>
+<li>Chat and communication</li>
+<li>Profile and user interactions</li>
+<li>Location-based discovery</li>
+<li>Marketplace functionality</li>
+</ul>
+
+<div class="portfolio-tech">
+Android · Kotlin · Java · Firebase · REST APIs
+</div>
+
+</div>
+
+<div class="portfolio-card portfolio-project">
+
+<h3>Saudi Arabia Academic Calendar</h3>
+
+<span class="portfolio-project-type">
+Utility Application
+</span>
+
+<p>
+Academic calendar application designed to help users
+keep track of academic schedules, events, and important dates.
+</p>
+
+<ul>
+<li>Academic calendar information</li>
+<li>Events and reminders</li>
+<li>Calendar-related functionality</li>
+<li>Regional requirements</li>
+</ul>
+
+<p>
+<strong>Impact:</strong> Used by 500+ educators.
+</p>
+
+</div>
+
+<div class="portfolio-card portfolio-project">
+
+<h3>Logistica India</h3>
+
+<span class="portfolio-project-type">
+Logistics & Inventory
+</span>
+
+<p>
+Application supporting logistics, inventory management,
+and warehouse-related operational workflows.
+</p>
+
+<ul>
+<li>Inventory management</li>
+<li>Stock monitoring</li>
+<li>Warehouse operations</li>
+<li>Business data management</li>
+<li>Application integrations</li>
+</ul>
+
+</div>
+
+</div>
 
 ---
 
-### 📦 Logistica India
+# Professional Experience
 
-A logistics management application focused on stock monitoring and warehouse operations.
+<div class="portfolio-timeline">
 
-**Features:**
-- Inventory and stock monitoring.
-- Warehouse management workflows.
-- Operational data management.
-- Application and backend integration.
+<div class="portfolio-timeline-item">
+
+<h3>Senior Software Engineer</h3>
+
+<strong>Recro · Client: Influx</strong>
+
+<span class="portfolio-date">
+April 2026 – September 2026
+</span>
+
+<p>
+Contributed to cinema platform development, including Marcus,
+with work involving Java backend APIs, business logic,
+request and response handling, service integrations,
+debugging, and cross-component collaboration.
+</p>
+
+</div>
+
+<div class="portfolio-timeline-item">
+
+<h3>SDE II – Software Engineer</h3>
+
+<strong>TEKsystems · Client: Tata CLiQ</strong>
+
+<span class="portfolio-date">
+May 2022 – April 2026
+</span>
+
+<p>
+Contributed to Tata CLiQ Fashion and Tata CLiQ Luxury,
+working across Android application development and
+Java backend services in the e-commerce domain.
+</p>
+
+</div>
+
+<div class="portfolio-timeline-item">
+
+<h3>Android Developer</h3>
+
+<strong>Mobcoder Technologies Pvt. Ltd.</strong>
+
+<span class="portfolio-date">
+December 2021 – April 2022
+</span>
+
+<p>
+Worked on Android application development,
+feature implementation, API integrations,
+and application enhancements.
+</p>
+
+</div>
+
+<div class="portfolio-timeline-item">
+
+<h3>Android Developer</h3>
+
+<strong>Augurs Technologies Pvt. Ltd.</strong>
+
+<span class="portfolio-date">
+June 2020 – December 2021
+</span>
+
+<p>
+Developed Android applications, integrated APIs,
+and contributed to feature development,
+maintenance, and application releases.
+</p>
+
+</div>
+
+<div class="portfolio-timeline-item">
+
+<h3>Software Engineer</h3>
+
+<strong>FirstWire Apps</strong>
+
+<span class="portfolio-date">
+August 2018 – March 2020
+</span>
+
+<p>
+Contributed to software development involving
+application business logic, database functionality,
+API integrations, and feature enhancements.
+</p>
+
+</div>
+
+<div class="portfolio-timeline-item">
+
+<h3>Android Developer</h3>
+
+<strong>Logimetrix Techsolutions Pvt. Ltd.</strong>
+
+<span class="portfolio-date">
+September 2017 – August 2018
+</span>
+
+<p>
+Developed Android applications involving
+location-based services, database operations,
+attendance-related functionality, and integrations.
+</p>
+
+</div>
+
+</div>
 
 ---
 
-## 🏅 Certifications & Recognition
+# Technical Skills
 
-📜 [**View My Certificates Portfolio**](https://sunny963.github.io/Certificates/)
+<div class="portfolio-skills">
 
-- **Tech Champion Recognition** – Tata CLiQ Luxury
-- **Certificate of Appreciation** – Tata CLiQ Fashion
-- Android Development
-- Kotlin Development
-- Jetpack Compose
-- Kotlin Multiplatform
-- Compose Multiplatform
-- Spring Boot Development
+<h3>Programming Languages</h3>
+
+Java · Kotlin · SQL
+
+<h3>Android Development</h3>
+
+Android SDK · Jetpack Compose · MVVM · Clean Architecture · MVI · Coroutines · Flow · StateFlow · SharedFlow · Room · DataStore · Hilt · Koin · WorkManager · Navigation · Modularization
+
+<h3>Java Backend Development</h3>
+
+Java · Spring Boot · Spring Framework · Spring MVC · Spring Data JPA · Hibernate · Spring Security · Spring Cloud · Microservices · Eureka · OpenFeign · WebClient · RestClient
+
+<h3>API Development & Security</h3>
+
+REST APIs · JSON · JWT · OAuth 2.0 · Authentication · Authorization · API Validation · Exception Handling · Swagger/OpenAPI
+
+<h3>Database & Messaging</h3>
+
+PostgreSQL · SQL · SQLite · Room · Redis · Kafka · Database Transactions · Query Optimization
+
+<h3>Testing & Tools</h3>
+
+JUnit · Mockito · Git · GitHub · GitLab · Gradle · Maven · Docker · Postman · Android Studio · IntelliJ IDEA · CI/CD · Jira · Agile · Scrum
+
+</div>
 
 ---
 
-## 🏆 Achievements
+# Certifications & Recognition
 
-- Recognized for technical contributions and code support at Tata CLiQ Luxury.
-- Received appreciation for contributions to Tata CLiQ Fashion.
-- Contributed to performance optimization, application stability, and scalable application development.
-- Experienced in implementing maintainable application architecture and best coding practices.
-- Contributed to e-commerce applications with large user bases and complex business workflows.
+<div class="portfolio-card">
+
+<h3>Recognition</h3>
+
+<ul>
+<li><strong>Tech Champion Recognition</strong> — Tata CLiQ Luxury</li>
+<li><strong>Certificate of Appreciation</strong> — Tata CLiQ Fashion</li>
+</ul>
+
+<h3>Professional Learning</h3>
+
+<p>
+Android Development · Kotlin · Kotlin Multiplatform ·
+Compose Multiplatform · Java · Spring Boot
+</p>
+
+<a href="https://sunny963.github.io/Certificates/"
+   class="portfolio-btn portfolio-btn-primary">
+  View Certificates
+</a>
+
+</div>
 
 ---
 
-## 🤝 Let's Connect!
+# Let's Connect
 
-I'm open to opportunities involving Android Native Development, Java Backend Development, Kotlin, Spring Boot, and scalable software engineering.
+<div class="portfolio-contact">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shailesh-singh-8a5108124/)
+<h2>Let's build something meaningful.</h2>
 
-[![Gmail](https://img.shields.io/badge/Email-%23EE0000.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shailesh2771993@gmail.com)
+<p>
+I'm open to opportunities involving Android Engineering
+and Java Backend Development, and I'm always interested
+in discussing engineering challenges, technology,
+and product development.
+</p>
 
-📧 **Email:** shailesh2771993@gmail.com
+<div class="portfolio-actions">
 
-📍 **Location:** India | Open to Remote, Hybrid & Relocation Opportunities
+<a href="mailto:shailesh2771993@gmail.com"
+   class="portfolio-btn portfolio-btn-primary">
+  Email Me
+</a>
+
+<a href="https://www.linkedin.com/in/shailesh-singh-8a5108124/"
+   class="portfolio-btn portfolio-btn-secondary"
+   target="_blank"
+   rel="noopener noreferrer">
+  LinkedIn
+</a>
+
+<a href="https://github.com/sunny963"
+   class="portfolio-btn portfolio-btn-secondary"
+   target="_blank"
+   rel="noopener noreferrer">
+  GitHub
+</a>
+
+</div>
+
+<p class="portfolio-contact-details">
+India · Open to Remote, Hybrid & Relocation
+</p>
+
+</div>
