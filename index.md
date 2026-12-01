@@ -464,6 +464,7 @@ JUnit · Mockito · Git · GitHub · GitLab · Gradle · Maven · Docker · Post
 
 ---
 
+
 # Certifications & Recognition
 
 <div class="portfolio-card">
@@ -475,6 +476,24 @@ JUnit · Mockito · Git · GitHub · GitLab · Gradle · Maven · Docker · Post
 <li><strong>Certificate of Appreciation</strong> — Tata CLiQ Fashion</li>
 </ul>
 
+<h3>Certifications</h3>
+
+<ul>
+<li>
+<strong>Kotlin Multiplatform Development</strong> —
+LinkedIn Learning
+<a href="Certificate_Kotlin_Multi_Platform__LinkedIn_Learning.pdf"
+target="_blank">View Certificate</a>
+</li>
+
+<li>
+<strong>Spring 6 with Spring Boot 3</strong> —
+LinkedIn Learning
+<a href="Certificate_Spring_6_with_Spring_Boot_3__LinkedIn_Learning.pdf"
+target="_blank">View Certificate</a>
+</li>
+</ul>
+
 <h3>Professional Learning</h3>
 
 <p>
@@ -484,7 +503,7 @@ Compose Multiplatform · Java · Spring Boot
 
 <a href="https://sunny963.github.io/Certificates/"
    class="portfolio-btn portfolio-btn-primary">
-  View Certificates
+  View All Certificates
 </a>
 
 </div>
