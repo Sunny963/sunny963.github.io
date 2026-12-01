@@ -22,6 +22,10 @@ body,#main,.page,.page__content{background:transparent}
    GLOBAL THEME LAYOUT RESET
    ========================================================= */
 
+/* =========================================================
+   THEME CONTAINER — FULL VIEWPORT WIDTH
+   ========================================================= */
+
 html,
 body {
   width: 100%;
@@ -29,16 +33,22 @@ body {
   overflow-x: clip;
 }
 
+/* Break the theme's constrained main container */
 #main {
   display: block !important;
+  position: relative !important;
+
   width: 100vw !important;
   max-width: none !important;
+
   margin-left: calc(50% - 50vw) !important;
   margin-right: 0 !important;
+
   padding: 0 !important;
   box-sizing: border-box !important;
 }
 
+/* Remove constraints from nested theme wrappers */
 .initial-content,
 .page,
 .page__inner-wrap,
@@ -46,21 +56,25 @@ body {
   display: block !important;
   width: 100% !important;
   max-width: none !important;
+
   margin: 0 !important;
   padding: 0 !important;
+
   float: none !important;
   box-sizing: border-box !important;
 }
 
 /* =========================================================
-   PORTFOLIO SHELL
+   PORTFOLIO OUTER SPACING
    ========================================================= */
 
 .portfolio-shell {
   width: 100% !important;
   max-width: none !important;
+
   margin: 0 !important;
   padding: 40px !important;
+
   box-sizing: border-box !important;
 }
 
@@ -71,14 +85,16 @@ body {
   }
 }
 
-/* Mobile — preserve current appearance */
+/* Mobile — preserve the layout you liked */
 @media (max-width: 650px) {
   #main {
     width: 100% !important;
-    margin: 0 !important;
+    margin-left: 0 !important;
   }
 
   .portfolio-shell {
+    width: 100% !important;
+    margin: 0 !important;
     padding: 16px !important;
   }
 }
