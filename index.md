@@ -479,19 +479,9 @@ JUnit · Mockito · Git · GitHub · GitLab · Gradle · Maven · Docker · Post
 <h3>Certifications</h3>
 
 <ul>
-<li>
-<strong>Kotlin Multiplatform Development</strong> —
-LinkedIn Learning
-<a href="Certificate_Kotlin_Multi_Platform__LinkedIn_Learning.pdf"
-target="_blank">View Certificate</a>
-</li>
+<li><strong>Kotlin Multiplatform Development</strong> — LinkedIn Learning</li>
 
-<li>
-<strong>Spring 6 with Spring Boot 3</strong> —
-LinkedIn Learning
-<a href="Certificate_Spring_6_with_Spring_Boot_3__LinkedIn_Learning.pdf"
-target="_blank">View Certificate</a>
-</li>
+<li><strong>Spring 6 with Spring Boot 3</strong> — LinkedIn Learning</li>
 </ul>
 
 <h3>Professional Learning</h3>
