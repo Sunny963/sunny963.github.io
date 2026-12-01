@@ -1,0 +1,457 @@
+/* =====================================================
+   SHAILESH SINGH - PROFESSIONAL PORTFOLIO
+   ===================================================== */
+
+/* ---------- General ---------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+               Roboto, Helvetica, Arial, sans-serif;
+}
+
+.page__content {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.page__content h2 {
+  margin-top: 3rem;
+  margin-bottom: 1.3rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #e5e7eb;
+  font-weight: 750;
+  letter-spacing: -0.4px;
+}
+
+.page__content h3 {
+  font-weight: 700;
+  letter-spacing: -0.2px;
+}
+
+.page__content a {
+  transition: all 0.2s ease;
+}
+
+/* ---------- Hero ---------- */
+
+.portfolio-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 4rem 2rem;
+  margin: 1.5rem 0 2rem;
+  border-radius: 24px;
+  text-align: center;
+  color: #ffffff;
+
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(59, 130, 246, 0.35),
+      transparent 40%
+    ),
+    linear-gradient(
+      135deg,
+      #0f172a,
+      #172554 55%,
+      #1e3a8a
+    );
+
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.12);
+}
+
+.portfolio-hero h1 {
+  margin: 1rem 0;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 850;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  color: #ffffff;
+}
+
+.portfolio-hero h1 span {
+  color: #93c5fd;
+}
+
+.portfolio-hero h2 {
+  margin: 1rem 0;
+  border: none;
+  font-size: clamp(1.15rem, 3vw, 1.8rem);
+  font-weight: 600;
+  color: #dbeafe;
+}
+
+.portfolio-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  color: #93c5fd;
+}
+
+.portfolio-subtitle {
+  max-width: 760px;
+  margin: 1.5rem auto;
+  font-size: 1.08rem;
+  line-height: 1.8;
+  color: #e2e8f0;
+}
+
+.portfolio-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin: 1.7rem 0;
+}
+
+.portfolio-tags span {
+  padding: 0.45rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.portfolio-status {
+  margin-top: 1.8rem;
+  font-size: 0.85rem;
+  color: #86efac;
+}
+
+/* ---------- Buttons ---------- */
+
+.portfolio-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  margin: 2rem 0;
+}
+
+.portfolio-btn {
+  display: inline-block;
+  padding: 0.8rem 1.35rem;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-weight: 750;
+  text-decoration: none !important;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.portfolio-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-btn-primary {
+  background: #60a5fa;
+  color: #0f172a !important;
+  border: 1px solid #60a5fa;
+}
+
+.portfolio-btn-primary:hover {
+  background: #93c5fd;
+}
+
+.portfolio-btn-secondary {
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.portfolio-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ---------- Stats ---------- */
+
+.portfolio-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 2rem 0 3rem;
+}
+
+.portfolio-stat {
+  padding: 1.5rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  text-align: center;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease;
+}
+
+.portfolio-stat:hover {
+  transform: translateY(-4px);
+}
+
+.portfolio-stat strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #2563eb;
+}
+
+.portfolio-stat span {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+/* ---------- Expertise & Project Grids ---------- */
+
+.portfolio-expertise-grid,
+.portfolio-project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.portfolio-card {
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-5px);
+  border-color: #bfdbfe;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.portfolio-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  border: none;
+  font-size: 1.3rem;
+  font-weight: 750;
+}
+
+.portfolio-card p {
+  line-height: 1.75;
+}
+
+.portfolio-card ul {
+  padding-left: 1.3rem;
+}
+
+.portfolio-card li {
+  margin-bottom: 0.4rem;
+}
+
+.portfolio-project-type {
+  display: inline-block;
+  margin-bottom: 0.9rem;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: #2563eb;
+}
+
+.portfolio-tech {
+  margin-top: 1.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+  font-size: 0.82rem;
+  line-height: 1.8;
+  color: #64748b;
+}
+
+/* ---------- Experience Timeline ---------- */
+
+.portfolio-timeline {
+  position: relative;
+  margin: 2rem 0;
+  padding-left: 1.4rem;
+  border-left: 2px solid #dbeafe;
+}
+
+.portfolio-timeline-item {
+  position: relative;
+  padding: 0 0 2.3rem 1.4rem;
+}
+
+.portfolio-timeline-item:last-child {
+  padding-bottom: 0.5rem;
+}
+
+.portfolio-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.85rem;
+  top: 0.4rem;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #2563eb;
+  box-shadow: 0 0 0 4px #dbeafe;
+}
+
+.portfolio-timeline-item h3 {
+  margin-top: 0;
+  margin-bottom: 0.3rem;
+  border: none;
+  font-size: 1.15rem;
+}
+
+.portfolio-timeline-item strong {
+  display: block;
+  color: #475569;
+}
+
+.portfolio-date {
+  display: inline-block;
+  margin: 0.55rem 0;
+  font-size: 0.84rem;
+  font-weight: 750;
+  color: #2563eb;
+}
+
+.portfolio-timeline-item p {
+  margin-top: 0.5rem;
+  line-height: 1.75;
+}
+
+/* ---------- Skills ---------- */
+
+.portfolio-skills {
+  line-height: 2;
+}
+
+.portfolio-skills h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.4rem;
+  font-size: 1.05rem;
+  color: #1e40af;
+}
+
+/* ---------- Certifications ---------- */
+
+.portfolio-card a {
+  margin-top: 0.5rem;
+}
+
+/* ---------- Contact ---------- */
+
+.portfolio-contact {
+  padding: 2.8rem 1.5rem;
+  margin: 2rem 0;
+  border-radius: 20px;
+  text-align: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eff6ff,
+      #f8fafc
+    );
+
+  border: 1px solid #dbeafe;
+}
+
+.portfolio-contact h2 {
+  margin-top: 0;
+  border: none;
+  font-size: 1.8rem;
+}
+
+.portfolio-contact p {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.portfolio-contact .portfolio-btn-secondary {
+  color: #1e293b !important;
+  border-color: #cbd5e1;
+  background: #ffffff;
+}
+
+.portfolio-contact .portfolio-btn-secondary:hover {
+  background: #e2e8f0;
+}
+
+.portfolio-contact-details {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* ---------- Responsive ---------- */
+
+@media screen and (max-width: 900px) {
+
+  .portfolio-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .portfolio-expertise-grid,
+  .portfolio-project-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media screen and (max-width: 600px) {
+
+  .portfolio-hero {
+    padding: 2.5rem 1.2rem;
+    border-radius: 16px;
+  }
+
+  .portfolio-hero h1 {
+    letter-spacing: -0.5px;
+  }
+
+  .portfolio-subtitle {
+    font-size: 0.98rem;
+  }
+
+  .portfolio-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .portfolio-btn {
+    text-align: center;
+  }
+
+  .portfolio-stats {
+    gap: 0.7rem;
+  }
+
+  .portfolio-stat {
+    padding: 1.1rem 0.7rem;
+  }
+
+  .portfolio-stat strong {
+    font-size: 1.2rem;
+  }
+
+  .portfolio-stat span {
+    font-size: 0.75rem;
+  }
+
+  .portfolio-card {
+    padding: 1.2rem;
+  }
+
+}
