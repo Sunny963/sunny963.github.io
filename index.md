@@ -16,10 +16,10 @@ author_profile: false
 
   <h2>Building Mobile Experiences & Backend Systems</h2>
 
-  <p class="portfolio-subtitle" style="text-align: center;">
-    Senior Android Developer specializing in Kotlin and Java,
-    with professional experience in Java Backend Development,
-    Spring Boot, REST APIs, and backend services.
+  <p class="portfolio-subtitle">
+  Senior Android Developer specializing in Kotlin and Java,
+  with professional experience in Java Backend Development,
+  Spring Boot, REST APIs, and backend services.
   </p>
 
   <div class="portfolio-tags">
