@@ -61,34 +61,30 @@ body {
 }
 
 /* =========================================================
-   PORTFOLIO OUTER SPACING — VIEWPORT CENTERED
+   PORTFOLIO OUTER SPACING
    ========================================================= */
 
 .portfolio-shell {
-  position: relative !important;
-  left: 50% !important;
-  transform: translateX(-50%) !important;
-
-  width: calc(100vw - 80px) !important;
+  width: calc(100% - 80px) !important;
   max-width: none !important;
-
-  margin: 0 !important;
-  padding: 0 !important;
-
+  margin-left: 40px !important;
+  margin-right: 40px !important;
   box-sizing: border-box !important;
 }
 
 /* Tablet */
 @media (max-width: 900px) {
   .portfolio-shell {
-    width: calc(100vw - 48px) !important;
+    width: calc(100% - 48px) !important;
+    margin-left: 24px !important;
+    margin-right: 24px !important;
   }
 }
 
-/* Mobile */
+/* Mobile — preserve the working layout */
 @media (max-width: 650px) {
   .portfolio-shell {
-    width: calc(100vw - 32px) !important;
+    width: calc(100% - 32px) !important;
     margin-left: 16px !important;
     margin-right: 16px !important;
   }
