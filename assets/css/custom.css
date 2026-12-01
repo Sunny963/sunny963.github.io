@@ -18,21 +18,75 @@ body,#main,.page,.page__content{background:transparent}
   padding-left: 0 !important;
   padding-right: 0 !important;
 }
-/* Break the shell out of any theme-constrained parent on tablet/desktop */
-@media (min-width: 768px) {
+/* =========================================================
+   GLOBAL LAYOUT — FULL VIEWPORT WIDTH
+   ========================================================= */
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+#main,
+.initial-content,
+.page,
+.page__inner-wrap,
+.page__content {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+}
+
+#main,
+.initial-content {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.page,
+.page__inner-wrap {
+  float: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.page__content {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* =========================================================
+   PORTFOLIO OUTER SPACING
+   ========================================================= */
+
+.portfolio-shell {
+  width: calc(100vw - 60px) !important;
+  max-width: none !important;
+  margin-left: 30px !important;
+  margin-right: 30px !important;
+  box-sizing: border-box !important;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
   .portfolio-shell {
-    width: 94vw !important;
-    max-width: none !important;
-    margin-left: calc(50% - 50vw + 3vw) !important;
-    margin-right: 0 !important;
+    width: calc(100vw - 40px) !important;
+    margin-left: 20px !important;
+    margin-right: 20px !important;
   }
 }
-@media (max-width: 767px) {
+
+/* Mobile */
+@media (max-width: 650px) {
   .portfolio-shell {
-    width: calc(100% - 32px) !important;
-    max-width: none !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+    width: calc(100vw - 32px) !important;
+    margin-left: 16px !important;
+    margin-right: 16px !important;
   }
 }
 .portfolio-shell,.portfolio-shell *,.portfolio-shell *:before,.portfolio-shell *:after{box-sizing:border-box}.portfolio-shell{width:100%;color:var(--p-text)}.portfolio-shell p,.portfolio-shell li{font-size:.97rem;line-height:1.8}.portfolio-shell a{text-decoration:none}.portfolio-shell a:hover{text-decoration:none}.portfolio-section{margin:clamp(3.8rem,8vw,6.2rem) 0;scroll-margin-top:2rem}.section-heading{margin-bottom:1.9rem}.section-eyebrow{margin:0 0 .65rem!important;color:var(--p-blue);font-size:.7rem!important;font-weight:850;letter-spacing:.16em;line-height:1.5!important;text-transform:uppercase}.section-heading h2{margin:0;color:var(--p-ink);font-size:clamp(1.9rem,4vw,3rem);font-weight:850;line-height:1.15;letter-spacing:-.045em;border:0}.section-heading h2 span{color:var(--p-blue)}.section-intro{max-width:720px;margin:.9rem 0 0;color:var(--p-muted)}.section-heading-row{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem}.section-side-note{max-width:330px;margin:0 0 .25rem;color:var(--p-muted);font-size:.9rem!important}
