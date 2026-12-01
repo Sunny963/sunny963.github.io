@@ -528,7 +528,7 @@ and product development.
 </div>
 
 <p class="portfolio-contact-details">
-India · Open to Remote, Hybrid & Relocation
+  🌍 Open to Global Opportunities · Remote · Hybrid · Relocation
 </p>
 
 </div>
